@@ -57,13 +57,6 @@ The existing notebook is being studied, tested and documented. Further experimen
 - Ensemble learning
 - Model evaluation
 
-## Acknowledgements
-
-This project is based on an existing implementation by Eshan Bhardwaj.
-
-Original repository: https://github.com/Eshan1901/exoplane-detection
-
-The notebook is being used as a learning reference, with attribution to the original author.
 
 ## Author
 
