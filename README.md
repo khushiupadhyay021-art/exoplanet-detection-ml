@@ -2,64 +2,57 @@
 
 ## Overview
 
-This project explores the use of Machine Learning techniques to identify potential exoplanet signals using stellar brightness measurements from the Kepler mission.
+This project explores the use of machine learning and deep learning techniques to identify potential exoplanets using stellar brightness measurements from NASA's Kepler mission.
 
-The project uses labelled time-series data to investigate patterns in stellar light curves and explore how machine learning can help distinguish between different astronomical observations.
+The objective is to classify stars based on their light-curve data and identify patterns that may indicate the presence of an exoplanet.
 
-## Objectives
+## Dataset
 
-- Understand and explore Kepler light-curve data.
-- Perform data preprocessing and analysis.
-- Explore machine learning and ensemble learning techniques.
-- Evaluate model performance using appropriate classification metrics.
-- Understand the application of ML in astronomical research.
+The project uses the **Kepler Labelled Time Series Dataset**, which contains labelled stellar flux measurements.
+
+- Training data: `exoTrain.csv`
+- Testing data: `exoTest.csv`
+
+**Dataset source:** [Kepler Labelled Time Series Data – Kaggle](https://www.kaggle.com/datasets/keplersmachines/kepler-labelled-time-series-data)
+
+Note: The dataset files are hosted separately on Kaggle and are not included in this repository due to their size.
 
 ## Technologies Used
 
 - Python
 - NumPy
 - Pandas
-- Jupyter Notebook
-- Scikit-learn (to be verified against the notebook)
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- TensorFlow / Keras
 
-## Dataset
+## Project Workflow
 
-The project uses the Kepler Labelled Time Series Dataset.
+The existing notebook includes the following stages:
 
-The notebook references two files:
+1. Data loading and exploration
+2. Data preprocessing
+3. Handling class imbalance
+4. Model development using a CNN-LSTM architecture
+5. Model training with class weights and early stopping
+6. Training and validation performance visualisation
 
-- `exoTrain.csv`
-- `exoTest.csv`
-
-The dataset files are not currently included in this repository. Dataset setup instructions will be added after verifying the notebook's expected file paths.
-
-## Project Structure
+## Repository Structure
 
 ```text
 exoplanet-detection-ml/
 │
 ├── ensemble-ml.ipynb
 ├── README.md
-└── requirements.txt  (to be added)
+└── requirements.txt 
 ```
 
-## Current Status
+## How to Run
 
-This repository is currently being used as a learning and development project.
+1. Download the dataset from the Kaggle link above.
+2. Open the notebook using Kaggle Notebooks or a compatible Jupyter environment.
+3. Attach the dataset files.
+4. Update the dataset paths if required.
+5. Run the notebook cells in sequence.
 
-The existing notebook is being studied, tested and documented. Further experiments, model evaluation and independent improvements will be added as the project develops.
-
-## Learning Goals
-
-- Python for data science
-- Time-series data analysis
-- Classification algorithms
-- Ensemble learning
-- Model evaluation
-
-
-## Author
-
-Khushi Upadhyay
-
-GitHub: https://github.com/khushiupadhyay021-art
